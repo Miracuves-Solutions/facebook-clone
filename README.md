@@ -2,10 +2,10 @@
 
 [![Live Demo](https://img.shields.io/badge/Live_Demo-Try_Now-e8344f?style=for-the-badge)](https://mxbook.mimeld.com)
 [![Website](https://img.shields.io/badge/Solution_Page-miracuves.com-0b0b10?style=for-the-badge)](https://miracuves.com/facebook-clone/)
-[![Delivery](https://img.shields.io/badge/Go_Live-6_Working_Days-2ecc8f?style=for-the-badge)](https://miracuves.com/facebook-clone/#pricing)
-[![Support](https://img.shields.io/badge/Support-60_Days_+_12mo_Updates-blue?style=for-the-badge)](https://miracuves.com/facts/)
+[![Delivery](https://img.shields.io/badge/Go_Live-6_Working_Days-2ecc8f?style=for-the-badge)](https://miracuves.com/facebook-clone/#features)
+[![Support](https://img.shields.io/badge/Support-60_Days_+_12mo_Updates-blue?style=for-the-badge)](https://miracuves.com/facebook-clone/#features)
 
-**MXBook** is a production-ready, white-label Facebook clone: a complete social network with feeds, threads, DMs, and creator monetization — delivered with **100% source code ownership** in **6 working days**.
+**mxbook** is a production-ready, white-label Facebook clone: a complete social network with feeds, threads, DMs, and creator monetization — delivered with **100% source code ownership** in **6 working days**.
 
 > 🐦 **See it running before you talk to anyone.** Live iOS, Android, web, and admin console — demo credentials are printed on the [solution page](https://miracuves.com/facebook-clone#demo). No sales call required.
 
@@ -71,7 +71,7 @@ flowchart LR
 - ✅ 60 days post-launch support + 12 months of free updates
 - ✅ Documentation & handover
 
-**Pricing:** from **$2,899**, transparent on the [solution page](https://miracuves.com/facebook-clone/#pricing) — no "contact us for quote" games.
+**Pricing:** from **$2,899**, transparent on the [solution page](https://miracuves.com/facebook-clone/#features) — no "contact us for quote" games.
 
 ## 🆚 Why Not Build From Scratch?
 
@@ -80,10 +80,12 @@ Custom social platforms run $80k–$400k and 5–9 months. A proven white-label 
 ## 📚 Resources
 
 - 📖 [Facebook Clone — Full Solution Page](https://miracuves.com/facebook-clone) (features, pricing, demos, FAQ)
-- 💰 [How Much Does a Social Network App Cost in 2026?](https://miracuves.com/facebook-clone#pricing) pricing breakdown & what's included
-- 📝 [Best Facebook Clone Script in 2026](https://miracuves.com/facebook-clone/blog/) features, pricing & launch guide
-- 🧠 [Why Federated Networks Are the Future of Social](https://miracuves.com/facebook-clone/blog/) ActivityPub & the open social graph
-- ✅ [Miracuves Facts & Claims Ledger](https://miracuves.com/facebook-clone/facts/) every claim we make, verified
+- 💰 [How Much Does a Social Network App Cost in 2026?](https://miracuves.com/facebook-clone#features) pricing breakdown & what's included
+- 📝 [Best Facebook Clone Script in 2026](https://miracuves.com/facebook-clone#features) features, pricing & launch guide
+- 🧠 [Why Federated Networks Are the Future of Social](https://miracuves.com/facebook-clone#features) ActivityPub & the open social graph
+- ✅ [Miracuves Facts & Claims Ledger](https://miracuves.com/facebook-clone#faq) every claim we make, verified
+- 💻 [Facebook Clone — Technical Stack](https://miracuves.com/facebook-clone#techstack) languages, databases, infra, payments, hosting
+- 🔄 [Facebook Clone — How It Works / User Flow](https://miracuves.com/facebook-clone#flow) step-by-step product walkthrough
 
 ## 🏢 About Miracuves
 
@@ -95,7 +97,7 @@ Custom social platforms run $80k–$400k and 5–9 months. A proven white-label 
 
 ### ⚠️ Note on This Repository
 
-This repository is a product overview. The full source code is delivered to clients on purchase — see [what’s included](https://miracuves.com/facebook-clone/#included). For a hands-on evaluation, use the live demos above; credentials are public on the solution page.
+This repository is a product overview. The full source code is delivered to clients on purchase — see [what’s included](https://miracuves.com/facebook-clone/#features). For a hands-on evaluation, use the live demos above; credentials are public on the solution page.
 
 *Keywords: facebook clone, facebook clone script, social network, microblogging, white label social, creator monetization, Flutter social app, Node.js social platform*
 
@@ -106,7 +108,7 @@ This repository is a product overview. The full source code is delivered to clie
 TEMPLATE VARIABLE KEY — auto-generated from Netflix-Clone pattern
 ══════════════════════════════════════════════════
 {APP_NAME}        Facebook Clone
-{MX_NAME}         MXBook
+{MX_NAME}         mxbook
 {CATEGORY}        Social Network & Microblogging Platform
 {DEMO_WEB}        mxbook.mimeld.com
 {PRICE}           $2,899
